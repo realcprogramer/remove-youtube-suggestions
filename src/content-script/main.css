@@ -7,11 +7,12 @@ html[global_enable="true"] ytd-ad-slot-renderer,
 html[global_enable="true"] ytd-action-companion-ad-renderer,
 html[global_enable="true"] ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"],
 
-/* YouTube "Ask" (AI chat) button, Share and Hype */
+/* YouTube "Ask" (AI chat) button, Share, Hype and Topics */
 html[global_enable="true"] button-view-model.you-chat-entrypoint-button,
 html[global_enable="true"] yt-video-metadata-carousel-view-model,
 html[global_enable="true"] ytd-menu-renderer button-view-model:has(> button[aria-label="Share"]),
 html[global_enable="true"] ytd-menu-renderer button-view-model:has(> button[aria-label="Hype"]),
+html[global_enable="true"] #secondary yt-related-chip-cloud-renderer,
 
 /* General */
 html[global_enable="true"][remove_all_shorts="true"] a[title="Shorts"],
